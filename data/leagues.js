@@ -1,1 +1,1 @@
-window.FFL_LEAGUES={"174818026": {"name": "Valleyboiz PLUS", "seasons": [2026, 2026], "v": "f0a75c6ba5"}};
+window.FFL_LEAGUES={"174818026": {"name": "Valleyboiz PLUS", "seasons": [2026, 2026], "v": "3c26500778"}};
